@@ -28,11 +28,11 @@
   "models": 3,
   "baseModels": 3,
   "maxModels": 6,
-  "points": 45,
+  "points": 40,
   "modelBrackets": [
     {
       "models": 3,
-      "points": 45
+      "points": 40
     },
     {
       "models": 6,

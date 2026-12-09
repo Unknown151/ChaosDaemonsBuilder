@@ -171,7 +171,11 @@
       }
     ],
     "dp": 3,
-    "category": "Disruption"
+    "category": "Take and Hold",
+    "categories": [
+      "Take and Hold",
+      "Disruption"
+    ]
   },
   "legion-of-excess": {
     "id": "legion-of-excess",
@@ -640,7 +644,7 @@
     "name": "Lords of the Warp",
     "god": null,
     "dp": 1,
-    "category": "Purge the Foe",
+    "category": "Take and Hold",
     "ruleName": "Loci of Power",
     "ruleId": "lords-of-the-warp-rule",
     "ruleType": "Detachment Rule - Loci of Power",

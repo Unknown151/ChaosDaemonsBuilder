@@ -29,7 +29,7 @@
   "modelBreakdown": "1 Great Unclean One",
   "models": 1,
   "baseModels": 1,
-  "points": 265,
+  "points": 255,
   "weapons": {
     "ranged": [
       {
@@ -140,5 +140,5 @@
     "Plague flail can be replaced with 1 bileblade.",
     "Bilesword can be replaced with 1 doomsday bell."
   ],
-  "pointsThird": 280
+  "pointsThird": 270
 }

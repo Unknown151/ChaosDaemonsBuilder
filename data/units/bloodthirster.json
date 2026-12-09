@@ -29,7 +29,7 @@
   "modelBreakdown": "1 Bloodthirster",
   "models": 1,
   "baseModels": 1,
-  "points": 320,
+  "points": 310,
   "weapons": {
     "ranged": [
       {
@@ -142,5 +142,5 @@
   "wargearOptions": [
     "This model's great axe of Khorne can be replaced with 1 axe of Khorne and one of the following: 1 bloodflail; 1 lash of Khorne."
   ],
-  "pointsThird": 335
+  "pointsThird": 325
 }

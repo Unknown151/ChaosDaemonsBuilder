@@ -30,7 +30,7 @@
   "modelBreakdown": "1 Lord of Change",
   "models": 1,
   "baseModels": 1,
-  "points": 320,
+  "points": 310,
   "weapons": {
     "ranged": [
       {
@@ -127,5 +127,5 @@
   "wargearOptions": [
     "Can additionally take one of: rod of sorcery or baleful sword."
   ],
-  "pointsThird": 340
+  "pointsThird": 330
 }

@@ -353,7 +353,7 @@ main{max-width:1100px;margin:0 auto;padding:1rem}
 </head>
 <body>
 <header>
-  <h1>Chaos Daemons <span class="version">v0.16.2</span></h1>
+  <h1>Chaos Daemons <span class="version">v0.17</span></h1>
   <div class="header-controls">
     <nav class="tabs">
       <button class="tab-btn active" data-tab="units">Units</button>
@@ -795,7 +795,9 @@ function renderDetachmentSelector(){
   const cards = sorted.map(d=>{
     const active = isDetachmentActive(d.id);
     const blocked = !active && !canAddDetachment(d.id);
-    const color = DETACHMENT_CATEGORY_COLORS[d.category] || 'var(--border)';
+    const cats = d.categories || [d.category];
+    const cols = cats.map(c=>DETACHMENT_CATEGORY_COLORS[c] || 'var(--border)');
+    const color = cols.length>1 ? `linear-gradient(to right, ${cols.map((c,i)=>`${c} ${i*100/cols.length}% ${(i+1)*100/cols.length}%`).join(', ')})` : cols[0];
     return `<div class="det-card ${active?'active':''} ${blocked?'blocked':''}" onclick="toggleDetachmentSelection('${d.id}')">
       <div class="det-card-bar" style="background:${color}"></div>
       <div class="det-card-body">

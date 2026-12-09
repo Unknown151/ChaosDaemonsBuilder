@@ -27,7 +27,7 @@
   "modelBreakdown": "1 Bloodreaper; 9 Bloodletters",
   "models": 10,
   "baseModels": 10,
-  "points": 110,
+  "points": 100,
   "weapons": {
     "ranged": [],
     "melee": [
